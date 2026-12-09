@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "SportLink",
+    "slug": "sportlink",
+    "version": "0.1.0",
+    "scheme": "sportlink",
+    "plugins": ["expo-router"],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

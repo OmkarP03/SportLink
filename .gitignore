@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+web-build/
+/android/
+/ios/
+.npm-cache/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+supabase/.temp/
+supabase/.branches/
